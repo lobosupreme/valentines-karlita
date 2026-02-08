@@ -1,0 +1,202 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Karlita 💖</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(to bottom, #ffe6e6, #ffcccc);
+            color: #660033;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+            overflow-x: hidden;
+            animation: fadeBackground 5s infinite alternate;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .poem {
+            font-size: 1.1em;
+            line-height: 1.8;
+            max-width: 90%;
+            margin: 0 auto;
+            text-align: center;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 15px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 3s ease-in-out;
+            position: relative;
+            z-index: 1;
+        }
+
+        .interactive {
+            margin-top: 25px;
+            animation: fadeIn 4s ease-in-out;
+            position: relative;
+            z-index: 1;
+        }
+
+        button {
+            background-color: #ff4d4d;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 1.2em;
+            cursor: pointer;
+            border-radius: 8px;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            max-width: 300px;
+            width: 90%;
+        }
+
+        button:hover { background-color: #cc0000; }
+        button:active { transform: scale(1.05); }
+
+        #specialMessage {
+            display: none;
+            margin-top: 15px;
+            font-size: 1.3em;
+            color: #cc0000;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(255, 0, 0, 0.5);
+            animation: heartbeat 1.5s infinite;
+        }
+
+        .music-container { margin-top: 25px; position: relative; z-index: 1; }
+        iframe { width: 100%; max-width: 300px; height: 380px; border-radius: 10px; }
+
+        .spotify-button {
+            display: inline-block;
+            background-color: #1DB954;
+            color: white;
+            font-size: 1.1em;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+        }
+
+        .spotify-button:hover {
+            background-color: #158a3a;
+            transform: scale(1.05);
+        }
+
+        /* Heart styles */
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            color: #ff4d4d;
+            opacity: 0.7;
+            animation: floatHeart 6s linear forwards;
+            z-index: 0;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes heartbeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        @keyframes fadeBackground {
+            from { background: linear-gradient(to bottom, #ffe6e6, #ffcccc); }
+            to { background: linear-gradient(to bottom, #ffcccc, #ffe6e6); }
+        }
+
+        @keyframes floatHeart {
+            0% { transform: translateY(0) scale(1); opacity: 0.7; }
+            50% { transform: translateY(-100px) scale(1.2); opacity: 0.8; }
+            100% { transform: translateY(-250px) scale(0.8); opacity: 0; }
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8em; }
+            .poem { font-size: 1em; padding: 15px; line-height: 1.6; }
+            button { font-size: 1.1em; padding: 12px; }
+            #specialMessage { font-size: 1.2em; }
+            iframe { height: 300px; }
+            .heart { font-size: 16px; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Para Karlita 💖</h1>
+
+    <div class="poem">
+        <p>Naciste en un día hecho para amar,</p>
+        <p>cuando el mundo aprendía a soñar.</p>
+        <p>El cielo guardó colores del atardecer,</p>
+        <p>solo para verte sonreír y crecer.</p>
+        <br>
+        <p>Your eyes hold a quiet, beautiful light,</p>
+        <p>shy at first, then playful and bright.</p>
+        <p>Like sunsets that soften the edge of the day,</p>
+        <p>they make all my worries drift away.</p>
+        <br>
+        <p>When we load into a world side by side--</p>
+        <p>Fortnite, Minecraft, or something new--</p>
+        <p>the game almost fades into the night,</p>
+        <p>because the best part is sharing it with you.</p>
+        <br>
+        <p>Hoy celebramos tu día, Karlita querida,</p>
+        <p>tu cumpleaños y la magia en tu vida.</p>
+        <p>Every candle, every wish, every heart,</p>
+        <p>reminds me how lucky I am from the start.</p>
+    </div>
+
+    <div class="interactive">
+        <button onclick="showMessage()">Click for a Special Message</button>
+        <p id="specialMessage">Feliz Cumpleaños, mi Karlita querida. 💖</p>
+    </div>
+
+    <div class="music-container">
+        <p>🎶 Background music 🎶</p>
+        <iframe 
+            src="https://open.spotify.com/embed/playlist/2EJxjRN6ib2z0X4AhArwgU?utm_source=generator"
+            frameborder="0" 
+            allowtransparency="true" 
+            allow="encrypted-media">
+        </iframe>
+        <p>Or open Spotify directly:</p>
+        <a href="https://open.spotify.com/playlist/2EJxjRN6ib2z0X4AhArwgU?si=zNIxFDOsTOO8gkWnoEZPAQ&pi=EBPHBPCFRgWbz" 
+           target="_blank" class="spotify-button">
+           💚 Open Spotify Playlist
+        </a>
+    </div>
+
+    <script>
+        function showMessage() {
+            const message = document.getElementById('specialMessage');
+            message.style.display = 'block';
+            message.style.animation = 'heartbeat 1.5s infinite';
+        }
+
+        // Floating hearts
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.textContent = '❤️';
+            heart.style.left = Math.random() * window.innerWidth + 'px';
+            heart.style.top = window.innerHeight + 'px';
+            document.body.appendChild(heart);
+            setTimeout(() => { heart.remove(); }, 6000);
+        }
+
+        setInterval(createHeart, 800);
+    </script>
+</body>
+</html>
